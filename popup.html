@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <!-- Header -->
+  <div class="header">
+    <h3>Bookmarks by Website</h3>
+    <div>
+      <button id="darkModeBtn" title="Dark Mode" style="background: transparent; border: 2px solid transparent; cursor: pointer;">
+        <img src="dark.png" alt="Dark Mode" style="height: 18px; width: 18px;">
+      </button>
+      <button id="lightModeBtn" title="Light Mode" style="display: none; background: transparent; border: 2px solid transparent; cursor: pointer;">
+        <img src="light.png" alt="Light Mode" style="height: 18px; width: 18px;">
+      </button>
+    </div>
+  </div>
+
+  <!-- Add Bookmark Button -->
+  <button id="addBookmarkBtn">+ Bookmark Current Page</button>
+
+  <!-- Search Bar -->
+  <div class="search-wrapper">
+    <span class="search-icon">
+        <img src="search-dark-mode.png" alt="search" style="height: 18px; width: 18px;">
+    </span>
+    <span class="search-icon">
+        <img src="search-light-mode.png" alt="search light mo" style="height: 18px; width: 18px;">
+    </span>
+    <input type="text" id="searchInput" placeholder="Search bookmarks..." />
+  </div>
+
+  <!-- Domain Dropdown (Custom) -->
+  <div class="custom-select" id="customSelect">
+    <div class="custom-select-trigger" id="customSelectTrigger">
+      <span id="customSelectText">-- Choose a Website --</span>
+      <span class="custom-select-arrow">▼</span>
+    </div>
+    <ul class="custom-select-options hidden" id="customSelectOptions"></ul>
+  </div>
+
+  <!-- Bookmark List -->
+  <ul id="bookmarkList"></ul>
+
+  <!-- Confirmation Modal -->
+  <div id="confirmOverlay" class="confirm-overlay hidden">
+    <div class="confirm-box">
+      <p id="confirmMsg">Remove this bookmark?</p>
+      <div class="confirm-actions">
+        <button id="confirmYes" class="confirm-yes">Remove</button>
+        <button id="confirmNo" class="confirm-no">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

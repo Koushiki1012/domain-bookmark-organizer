@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Domain Bookmark Organizer",
+  "version": "1.0",
+  "description": "Groups and displays your bookmarks by website domain.",
+  "permissions": ["bookmarks", "activeTab", "favicon"],
+  "icons": {
+    "128": "bookmark.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "bookmark.png"
+  }
+}
